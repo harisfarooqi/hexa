@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Bakery - Fresh Baked Daily</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-bread-slice"></i>
+                <span>Artisan Bakery</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#ambiance">Ambiance</a></li>
+                <li><a href="#specialties">Specialties</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="order-btn">Order Now</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <div class="hero-bg-images">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1920&q=80" alt="Master Baker at Work" class="hero-bg-img active">
+                    <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=1920&q=80" alt="Baker Kneading Dough" class="hero-bg-img">
+                    <img src="https://images.unsplash.com/photo-1556910103-2c027eb42e0a?w=1920&q=80" alt="Bakery Interior" class="hero-bg-img">
+                    <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=1920&q=80" alt="Fresh Baked Goods" class="hero-bg-img">
+                </div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <span class="hero-badge">🥖 Fresh Daily Since 1985</span>
+                    <h1 class="hero-title">Freshly Baked <span>Perfection</span></h1>
+                    <p class="hero-subtitle">Handcrafted artisan breads and pastries made with love and the finest ingredients</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">
+                            <i class="fas fa-store"></i> Visit Our Shop
+                        </button>
+                        <button class="btn btn-secondary">
+                            <i class="fas fa-book"></i> View Menu
+                        </button>
+                    </div>
+                    <div class="hero-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% Natural</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>No Preservatives</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Daily Fresh</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-images">
+                    <div class="about-image-main">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80" alt="Master Baker at Work" class="animated-img">
+                        <div class="about-badge">
+                            <span class="years">38+</span>
+                            <span class="text">Years of Excellence</span>
+                        </div>
+                    </div>
+                    <div class="about-image-grid">
+                        <div class="about-img-small">
+                            <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=400&q=80" alt="Baker Kneading Dough" class="animated-img">
+                        </div>
+                        <div class="about-img-small">
+                            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400&q=80" alt="Bakery Kitchen" class="animated-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <span class="section-label">About Us</span>
+                    <h2 class="section-title">Baking Tradition <span>Since 1985</span></h2>
+                    <p class="section-description">
+                        Welcome to Artisan Bakery, where passion meets perfection. For over three decades, 
+                        we've been crafting the finest breads, pastries, and desserts using time-honored 
+                        techniques and premium ingredients.
+                    </p>
+                    <p class="section-description">
+                        Our master bakers wake up before dawn every day to ensure you get the freshest, 
+                        most delicious baked goods. From our signature sourdough to our decadent croissants, 
+                        every item is made with care and dedication.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <i class="fas fa-award"></i>
+                            <div>
+                                <h3>15+</h3>
+                                <p>Awards Won</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h3>50K+</h3>
+                                <p>Happy Customers</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <i class="fas fa-bread-slice"></i>
+                            <div>
+                                <h3>100+</h3>
+                                <p>Products</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Learn More About Us</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bakery Ambiance Section -->
+    <section class="ambiance" id="ambiance">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Bakery</span>
+                <h2 class="section-title">Experience Our <span>Warm Ambiance</span></h2>
+                <p class="section-subtitle">Step into our cozy bakery and feel the warmth of fresh baking</p>
+            </div>
+            <div class="ambiance-grid">
+                <div class="ambiance-item large">
+                    <img src="https://images.unsplash.com/photo-1556910103-2c027eb42e0a?w=800&q=80" alt="Bakery Interior" class="animated-img">
+                    <div class="ambiance-overlay">
+                        <h3>Cozy Interior</h3>
+                        <p>Our welcoming space invites you to stay and enjoy</p>
+                    </div>
+                </div>
+                <div class="ambiance-item">
+                    <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&q=80" alt="Bakery Counter" class="animated-img">
+                    <div class="ambiance-overlay">
+                        <h3>Fresh Display</h3>
+                        <p>Daily fresh baked goods on display</p>
+                    </div>
+                </div>
+                <div class="ambiance-item">
+                    <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=600&q=80" alt="Baker Working" class="animated-img">
+                    <div class="ambiance-overlay">
+                        <h3>Master Bakers</h3>
+                        <p>Watch our artisans at work</p>
+                    </div>
+                </div>
+                <div class="ambiance-item">
+                    <img src="https://images.unsplash.com/photo-1556910103-2c027eb42e0a?w=600&q=80" alt="Bakery Atmosphere" class="animated-img">
+                    <div class="ambiance-overlay">
+                        <h3>Warm Atmosphere</h3>
+                        <p>Feel the comfort of home</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Menu</span>
+                <h2 class="section-title">Freshly Baked <span>Daily Delights</span></h2>
+                <p class="section-subtitle">Discover our wide selection of artisan breads, pastries, and desserts</p>
+            </div>
+
+            <!-- Product Categories Filter -->
+            <div class="product-filter">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="bread">Breads</button>
+                <button class="filter-btn" data-filter="pastry">Pastries</button>
+                <button class="filter-btn" data-filter="cake">Cakes</button>
+                <button class="filter-btn" data-filter="cookie">Cookies</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card" data-category="bread">
+                    <div class="product-badge">Bestseller</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?w=600&q=80" alt="Artisan Sourdough Bread" class="animated-img">
+                        <button class="quick-view">
+                            <i class="fas fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Artisan Sourdough</h3>
+                        <p class="product-description">Traditional sourdough with crispy crust</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(124)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$8.99</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card" data-category="pastry">
+                    <div class="product-badge new">New</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=80" alt="Butter Croissant" class="animated-img">
+                        <button class="quick-view">
+                            <i class="fas fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Butter Croissant</h3>
+                        <p class="product-description">Flaky, buttery French pastry</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(89)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$4.50</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card" data-category="cake">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Chocolate Fudge Cake" class="animated-img">
+                        <button class="quick-view">
+                            <i class="fas fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chocolate Fudge Cake</h3>
+                        <p class="product-description">Rich and moist chocolate delight</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(156)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$24.99</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 4 -->
+                <div class="product-card" data-category="pastry">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1519915212116-7cfef71f1d3e?w=600&q=80" alt="Fruit Danish Pastry" class="animated-img">
+                        <button class="quick-view">
+                            <i class="fas fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Fruit Danish</h3>
+                        <p class="product-description">Sweet pastry with fresh fruit</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(67)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$5.25</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 5 -->
+                <div class="product-card" data-category="bread">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1586444248902-2f64eddc13df?w=600&q=80" alt="French Baguette" class="animated-img">
+                        <button class="quick-view">
+                            <i class="fas fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">French Baguette</h3>
+                        <p class="product-description">Classic French bread</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(98)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$6.75</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 6 -->
+                <div class="product-card" data-category="cookie">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600&q=80" alt="Chocolate Chip Cookies" class="animated-img">
+                        <button class="quick-view">
+                            <i class="fas fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chocolate Chip Cookies</h3>
+                        <p class="product-description">Classic cookies (6 pack)</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(203)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$7.99</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 7 -->
+                <div class="product-card" data-category="cake">
+                    <div class="product-badge">Special</div>
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&q=80" alt="New York Cheesecake" class="animated-img">
+                        <button class="quick-view">
+                            <i class="fas fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">New York Cheesecake</h3>
+                        <p class="product-description">Creamy classic cheesecake</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(187)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$28.99</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 8 -->
+                <div class="product-card" data-category="pastry">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=600&q=80" alt="Chocolate Éclair" class="animated-img">
+                        <button class="quick-view">
+                            <i class="fas fa-eye"></i> Quick View
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Chocolate Éclair</h3>
+                        <p class="product-description">French pastry with cream filling</p>
+                        <div class="product-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(112)</span>
+                        </div>
+                        <div class="product-footer">
+                            <span class="product-price">$6.50</span>
+                            <button class="add-to-cart">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all">
+                <button class="btn btn-outline">View All Products <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specialties Section -->
+    <section class="specialties" id="specialties">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">What Makes Us Special</span>
+                <h2 class="section-title">Our <span>Specialties</span></h2>
+            </div>
+            <div class="specialties-grid">
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=400&q=80" alt="Baker Kneading Dough" class="animated-img">
+                    </div>
+                    <div class="specialty-card-content">
+                        <div class="specialty-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3>100% Natural Ingredients</h3>
+                        <p>We use only the finest natural ingredients with no artificial additives or preservatives</p>
+                    </div>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400&q=80" alt="Baker at Work" class="animated-img">
+                    </div>
+                    <div class="specialty-card-content">
+                        <div class="specialty-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Baked Fresh Daily</h3>
+                        <p>Every morning we bake fresh to ensure you get the best quality and taste</p>
+                    </div>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=400&q=80" alt="Handcrafted Baking" class="animated-img">
+                    </div>
+                    <div class="specialty-card-content">
+                        <div class="specialty-icon">
+                            <i class="fas fa-hand-holding-heart"></i>
+                        </div>
+                        <h3>Handcrafted with Love</h3>
+                        <p>Each product is carefully handcrafted by our experienced bakers</p>
+                    </div>
+                </div>
+                <div class="specialty-card">
+                    <div class="specialty-image">
+                        <img src="https://images.unsplash.com/photo-1556910103-2c027eb42e0a?w=400&q=80" alt="Custom Cakes" class="animated-img">
+                    </div>
+                    <div class="specialty-card-content">
+                        <div class="specialty-icon">
+                            <i class="fas fa-birthday-cake"></i>
+                        </div>
+                        <h3>Custom Orders</h3>
+                        <p>We create custom cakes and pastries for your special occasions</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">Visual <span>Feast</span></h2>
+                <p class="section-subtitle">Take a look at our delicious creations</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1556910103-2c027eb42e0a?w=700&q=80" alt="Bakery Interior Ambiance" class="animated-img">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Cozy Bakery Interior</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=700&q=80" alt="Baker at Work" class="animated-img">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Master Baker Working</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=700&q=80" alt="Fresh Pastries Display" class="animated-img">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Fresh Pastries</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?w=700&q=80" alt="Baker Kneading Dough" class="animated-img">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Handcrafted Process</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?w=700&q=80" alt="Bakery Counter" class="animated-img">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Bakery Counter</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=700&q=80" alt="Baked Goods Display" class="animated-img">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Fresh Baked Goods</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Customer Reviews</span>
+                <h2 class="section-title">What Our <span>Customers Say</span></h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "The best bakery in town! Their sourdough bread is absolutely incredible. 
+                        I've been coming here for years and the quality never disappoints."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Amazing pastries and cakes! They made a custom birthday cake for my daughter 
+                        and it was not only beautiful but delicious. Highly recommend!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Happy Parent</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Fresh, delicious, and beautifully presented. The croissants are just like 
+                        the ones I had in Paris. This is my go-to bakery!"
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="author-info">
+                            <h4>Emma Williams</h4>
+                            <p>Food Enthusiast</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <span class="section-label">Get In Touch</span>
+                    <h2 class="section-title">Visit Us <span>Today</span></h2>
+                    <p>Stop by our bakery or place an order for pickup or delivery</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Location</h4>
+                                <p>123 Baker Street, Artisan District<br>New York, NY 10001</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Email</h4>
+                                <p>info@artisanbakery.com<br>orders@artisanbakery.com</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="info-text">
+                                <h4>Opening Hours</h4>
+                                <p>Mon - Sat: 7:00 AM - 8:00 PM<br>Sunday: 8:00 AM - 6:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h3>Send Us a Message</h3>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="form-group">
+                            <select>
+                                <option>Select Service</option>
+                                <option>Custom Order</option>
+                                <option>Bulk Order</option>
+                                <option>Catering</option>
+                                <option>General Inquiry</option>
+                            </select>
+                            <i class="fas fa-list"></i>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" required></textarea>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Artisan Bakery. All rights reserved. | Made with <i class="fas fa-heart" style="color: var(--primary);"></i> for fresh baked goods</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('navLinks');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Navbar scroll effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Active navigation link on scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinksAll = document.querySelectorAll('.nav-links a');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinksAll.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Product Filter
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const productCards = document.querySelectorAll('.product-card');
+
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active class from all buttons
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                button.classList.add('active');
+
+                const filterValue = button.getAttribute('data-filter');
+
+                productCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'block';
+                        card.style.animation = 'fadeInUp 0.5s ease-out';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Add to Cart functionality
+        let cartCount = 0;
+        const addToCartButtons = document.querySelectorAll('.add-to-cart');
+        const cartCountElement = document.querySelector('.cart-count');
+
+        addToCartButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                cartCount++;
+                cartCountElement.textContent = cartCount;
+                
+                // Animation effect
+                button.style.transform = 'scale(0.9)';
+                setTimeout(() => {
+                    button.style.transform = 'scale(1)';
+                }, 200);
+
+                // Show notification (you can enhance this)
+                button.innerHTML = '<i class="fas fa-check"></i> Added!';
+                setTimeout(() => {
+                    button.innerHTML = '<i class="fas fa-shopping-cart"></i> Add to Cart';
+                }, 1500);
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll indicator click
+        const scrollIndicator = document.querySelector('.scroll-indicator');
+        if (scrollIndicator) {
+            scrollIndicator.addEventListener('click', () => {
+                document.querySelector('#about').scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        }
+
+        // Form submission
+        const contactForm = document.querySelector('.contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert('Thank you for your message! We will get back to you soon.');
+                contactForm.reset();
+            });
+        }
+
+        // Enhanced Scroll Animations with Stagger
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    entry.target.classList.add('animated');
+                    
+                    // Add stagger delay for grid items
+                    if (entry.target.classList.contains('product-card') || 
+                        entry.target.classList.contains('specialty-card') ||
+                        entry.target.classList.contains('gallery-item')) {
+                        const delay = (index % 4) * 0.1;
+                        entry.target.style.animationDelay = `${delay}s`;
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections and cards with stagger
+        document.querySelectorAll('section, .product-card, .specialty-card, .testimonial-card, .gallery-item, .info-item').forEach((el, index) => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Hero Background Image Slider with Smooth Transitions
+        const heroImages = document.querySelectorAll('.hero-bg-img');
+        let currentImageIndex = 0;
+
+        function changeHeroImage() {
+            heroImages.forEach((img, index) => {
+                img.style.opacity = '0';
+                img.classList.remove('active');
+            });
+            
+            currentImageIndex = (currentImageIndex + 1) % heroImages.length;
+            const nextImage = heroImages[currentImageIndex];
+            nextImage.style.opacity = '1';
+            nextImage.classList.add('active');
+            
+            // Add zoom animation
+            nextImage.style.animation = 'fadeIn 2s ease-out, zoomIn 15s ease-in-out infinite';
+        }
+
+        // Change hero image every 4 seconds with smooth fade
+        if (heroImages.length > 0) {
+            // Initialize first image
+            heroImages[0].style.opacity = '1';
+            heroImages[0].style.animation = 'fadeIn 1s ease-out, zoomIn 15s ease-in-out infinite';
+            
+            setInterval(changeHeroImage, 4000);
+        }
+
+        // Parallax Effect for Hero
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                const heroImages = hero.querySelectorAll('.hero-bg-img');
+                heroImages.forEach(img => {
+                    img.style.transform = `translateY(${scrolled * 0.3}px)`;
+                });
+            }
+        });
+
+        // Mouse Movement Parallax Effect
+        document.addEventListener('mousemove', (e) => {
+            const cards = document.querySelectorAll('.product-card, .specialty-card, .testimonial-card');
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+            
+            cards.forEach((card, index) => {
+                const speed = (index % 3 + 1) * 0.5;
+                const x = (mouseX - 0.5) * speed;
+                const y = (mouseY - 0.5) * speed;
+                
+                if (card.matches(':hover')) {
+                    card.style.transform = `translateY(-12px) translate(${x}px, ${y}px)`;
+                }
+            });
+        });
+
+        // Animated Counter for Stats
+        const animateCounter = (element, target, duration = 2000) => {
+            let start = 0;
+            const increment = target / (duration / 16);
+            const timer = setInterval(() => {
+                start += increment;
+                if (start >= target) {
+                    element.textContent = target + '+';
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(start) + '+';
+                }
+            }, 16);
+        };
+
+        // Observe stats for counter animation
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.classList.contains('counted')) {
+                    entry.target.classList.add('counted');
+                    const statNumber = entry.target.querySelector('h3');
+                    if (statNumber) {
+                        const target = parseInt(statNumber.textContent);
+                        animateCounter(statNumber, target);
+                    }
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.stat-item').forEach(stat => {
+            statsObserver.observe(stat);
+        });
+
+        // Floating Particles Effect
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDelay = Math.random() * 2 + 's';
+            particle.style.animationDuration = (Math.random() * 3 + 5) + 's';
+            document.querySelector('.hero').appendChild(particle);
+            
+            setTimeout(() => {
+                particle.remove();
+            }, 8000);
+        }
+
+        // Create particles periodically
+        setInterval(createParticle, 300);
+
+        // Enhanced Product Filter with Animation
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                filterButtons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                const filterValue = button.getAttribute('data-filter');
+                let visibleCount = 0;
+
+                productCards.forEach((card, index) => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        setTimeout(() => {
+                            card.style.display = 'block';
+                            card.style.animation = `fadeInUp 0.5s ease-out ${visibleCount * 0.05}s both`;
+                            visibleCount++;
+                        }, 50);
+                    } else {
+                        card.style.animation = 'fadeIn 0.3s ease-out reverse';
+                        setTimeout(() => {
+                            card.style.display = 'none';
+                        }, 300);
+                    }
+                });
+            });
+        });
+
+        // Enhanced Add to Cart with Ripple Effect
+        addToCartButtons.forEach(button => {
+            button.addEventListener('click', function(e) {
+                cartCount++;
+                cartCountElement.textContent = cartCount;
+                
+                // Ripple effect
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.width = ripple.style.height = size + 'px';
+                ripple.style.left = x + 'px';
+                ripple.style.top = y + 'px';
+                ripple.style.position = 'absolute';
+                ripple.style.borderRadius = '50%';
+                ripple.style.background = 'rgba(255, 255, 255, 0.6)';
+                ripple.style.transform = 'scale(0)';
+                ripple.style.animation = 'ripple 0.6s ease-out';
+                ripple.style.pointerEvents = 'none';
+                
+                this.style.position = 'relative';
+                this.style.overflow = 'hidden';
+                this.appendChild(ripple);
+                
+                setTimeout(() => ripple.remove(), 600);
+                
+                // Button animation
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = 'scale(1)';
+                }, 200);
+
+                // Success feedback
+                const originalHTML = this.innerHTML;
+                this.innerHTML = '<i class="fas fa-check"></i> Added!';
+                this.style.background = 'var(--success)';
+                
+                setTimeout(() => {
+                    this.innerHTML = originalHTML;
+                    this.style.background = '';
+                }, 1500);
+            });
+        });
+
+        // Add ripple animation to CSS dynamically
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes ripple {
+                to {
+                    transform: scale(4);
+                    opacity: 0;
+                }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Smooth reveal animation for sections
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            sectionObserver.observe(section);
+        });
+
+        // Cursor follower effect (optional decorative element)
+        let cursor = document.createElement('div');
+        cursor.className = 'cursor-follower';
+        cursor.style.cssText = `
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--primary);
+            border-radius: 50%;
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            transition: transform 0.1s ease-out;
+            opacity: 0;
+        `;
+        document.body.appendChild(cursor);
+
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX - 10 + 'px';
+            cursor.style.top = e.clientY - 10 + 'px';
+            cursor.style.opacity = '0.5';
+        });
+
+        document.querySelectorAll('a, button, .product-card, .gallery-item').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.style.transform = 'scale(1.5)';
+                cursor.style.opacity = '0.8';
+            });
+            el.addEventListener('mouseleave', () => {
+                cursor.style.transform = 'scale(1)';
+                cursor.style.opacity = '0.5';
+            });
+        });
+
+        // Page load animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            setTimeout(() => {
+                document.body.style.transition = 'opacity 0.8s ease-out';
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+
+        // Scroll Progress Indicator
+        const scrollProgress = document.createElement('div');
+        scrollProgress.className = 'scroll-progress';
+        document.body.appendChild(scrollProgress);
+
+        window.addEventListener('scroll', () => {
+            const windowHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrolled = (window.pageYOffset / windowHeight) * 100;
+            scrollProgress.style.transform = `scaleX(${scrolled / 100})`;
+        });
+
+        // Enhanced Gallery Lightbox Effect
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        galleryItems.forEach(item => {
+            item.addEventListener('click', function() {
+                const img = this.querySelector('img');
+                const lightbox = document.createElement('div');
+                lightbox.style.cssText = `
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    background: rgba(0, 0, 0, 0.95);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 10000;
+                    opacity: 0;
+                    transition: opacity 0.3s;
+                    cursor: pointer;
+                `;
+                
+                const lightboxImg = document.createElement('img');
+                lightboxImg.src = img.src;
+                lightboxImg.style.cssText = `
+                    max-width: 90%;
+                    max-height: 90%;
+                    border-radius: 10px;
+                    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+                    transform: scale(0.8);
+                    transition: transform 0.3s;
+                `;
+                
+                lightbox.appendChild(lightboxImg);
+                document.body.appendChild(lightbox);
+                
+                setTimeout(() => {
+                    lightbox.style.opacity = '1';
+                    lightboxImg.style.transform = 'scale(1)';
+                }, 10);
+                
+                lightbox.addEventListener('click', () => {
+                    lightbox.style.opacity = '0';
+                    lightboxImg.style.transform = 'scale(0.8)';
+                    setTimeout(() => lightbox.remove(), 300);
+                });
+            });
+        });
+    </script>
+</body>
+</html>

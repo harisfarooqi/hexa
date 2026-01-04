@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFERNO - Premium Restaurant Experience</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated Background Particles -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-fire"></i>
+                <span>INFERNO</span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#combos" class="nav-link">Combos</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="reservation-btn">
+                <i class="fas fa-calendar-alt"></i>
+                Reserve Table
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+            <div class="flame-effect"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge animate-fade-in">
+                <i class="fas fa-star"></i>
+                Premium Dining Experience
+            </div>
+            <h1 class="hero-title animate-slide-up">
+                IGNITE YOUR <span class="gradient-text">CULINARY</span> SENSES
+            </h1>
+            <p class="hero-subtitle animate-slide-up-delay">
+                Where fire meets flavor, and passion meets perfection. Experience the ultimate fusion of taste and ambiance.
+            </p>
+            <div class="hero-buttons animate-fade-in-delay">
+                <button class="btn btn-primary">
+                    <i class="fas fa-utensils"></i>
+                    View Menu
+                </button>
+                <button class="btn btn-secondary">
+                    <i class="fas fa-play"></i>
+                    Watch Story
+                </button>
+            </div>
+            <div class="hero-stats animate-fade-in-delay-2">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50000">0</div>
+                    <div class="stat-label">Happy Customers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="150">0</div>
+                    <div class="stat-label">Signature Dishes</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Story</span>
+                <h2 class="section-title">Crafting <span class="gradient-text">Excellence</span> Since 2009</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Restaurant Interior">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="experience-badge">
+                        <div class="badge-number">15+</div>
+                        <div class="badge-text">Years of Excellence</div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p class="about-description">
+                        At INFERNO, we believe dining is an art form. Our chefs craft each dish with precision, passion, and a touch of fire. 
+                        We combine traditional techniques with modern innovation to create unforgettable culinary experiences.
+                    </p>
+                    <p class="about-description">
+                        Our restaurant features a stunning ambiance with warm fire accents, elegant black and red interiors, 
+                        and an atmosphere that ignites all your senses. Every visit is designed to be a memorable journey.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-box">
+                            <i class="fas fa-award"></i>
+                            <h4>Michelin Star Chef</h4>
+                            <p>World-renowned culinary expertise</p>
+                        </div>
+                        <div class="feature-box">
+                            <i class="fas fa-seedling"></i>
+                            <h4>Fresh Ingredients</h4>
+                            <p>Locally sourced, daily delivered</p>
+                        </div>
+                        <div class="feature-box">
+                            <i class="fas fa-wine-glass"></i>
+                            <h4>Premium Selection</h4>
+                            <p>Curated wine & cocktail menu</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Menu</span>
+                <h2 class="section-title">Culinary <span class="gradient-text">Masterpieces</span></h2>
+                <p class="section-subtitle">Explore our carefully curated selection of premium dishes</p>
+            </div>
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i> All
+                </button>
+                <button class="filter-btn" data-filter="appetizers">
+                    <i class="fas fa-seedling"></i> Appetizers
+                </button>
+                <button class="filter-btn" data-filter="mains">
+                    <i class="fas fa-drumstick-bite"></i> Main Courses
+                </button>
+                <button class="filter-btn" data-filter="desserts">
+                    <i class="fas fa-birthday-cake"></i> Desserts
+                </button>
+                <button class="filter-btn" data-filter="beverages">
+                    <i class="fas fa-wine-glass"></i> Beverages
+                </button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Appetizers -->
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=600&q=80" alt="Truffle Arancini">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Truffle Arancini</h3>
+                            <span class="menu-item-price">$24</span>
+                        </div>
+                        <p class="menu-item-description">Crispy risotto balls infused with black truffle, stuffed with mozzarella, served with arugula and parmesan shavings</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Vegetarian</span>
+                            <span class="tag">Chef's Special</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1606755962773-d324e166a853?w=600&q=80" alt="Wagyu Beef Carpaccio">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Wagyu Beef Carpaccio</h3>
+                            <span class="menu-item-price">$38</span>
+                        </div>
+                        <p class="menu-item-description">Paper-thin slices of premium Wagyu beef, drizzled with truffle oil, capers, arugula, and shaved parmesan</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Premium</span>
+                            <span class="tag">Raw</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="appetizers">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=600&q=80" alt="Lobster Bisque">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Lobster Bisque</h3>
+                            <span class="menu-item-price">$28</span>
+                        </div>
+                        <p class="menu-item-description">Rich and creamy soup made from fresh lobster, cognac, and herbs, topped with crème fraîche and chives</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Seafood</span>
+                            <span class="tag">Gluten Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Courses -->
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=600&q=80" alt="Wagyu Ribeye">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Wagyu Ribeye Steak</h3>
+                            <span class="menu-item-price">$89</span>
+                        </div>
+                        <p class="menu-item-description">Premium 16oz Wagyu ribeye, flame-grilled to perfection, served with roasted vegetables, truffle mashed potatoes, and red wine jus</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Premium</span>
+                            <span class="tag">Signature</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=600&q=80" alt="Lobster Thermidor">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Lobster Thermidor</h3>
+                            <span class="menu-item-price">$75</span>
+                        </div>
+                        <p class="menu-item-description">Fresh whole lobster, cooked in white wine and brandy, stuffed with a creamy mixture of lobster meat, gruyère cheese, and herbs</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Seafood</span>
+                            <span class="tag">Chef's Special</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Duck Confit">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Duck Confit</h3>
+                            <span class="menu-item-price">$42</span>
+                        </div>
+                        <p class="menu-item-description">Slow-cooked duck leg in its own fat, served with cherry compote, roasted root vegetables, and a port wine reduction</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">French Classic</span>
+                            <span class="tag">Gluten Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="mains">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1571997478779-2adcbbe9ab2f?w=600&q=80" alt="Truffle Pasta">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Black Truffle Pasta</h3>
+                            <span class="menu-item-price">$48</span>
+                        </div>
+                        <p class="menu-item-description">Fresh handmade fettuccine tossed in black truffle cream sauce, topped with shaved black truffle and parmesan</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Vegetarian</span>
+                            <span class="tag">Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80" alt="Chocolate Soufflé">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Chocolate Soufflé</h3>
+                            <span class="menu-item-price">$18</span>
+                        </div>
+                        <p class="menu-item-description">Warm, airy chocolate soufflé with a molten center, served with vanilla ice cream and fresh berries</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Signature</span>
+                            <span class="tag">Hot</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="desserts">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=600&q=80" alt="Crème Brûlée">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Vanilla Crème Brûlée</h3>
+                            <span class="menu-item-price">$16</span>
+                        </div>
+                        <p class="menu-item-description">Classic French dessert with rich vanilla custard and a perfectly caramelized sugar top, served with shortbread cookies</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Classic</span>
+                            <span class="tag">Gluten Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=600&q=80" alt="Signature Cocktail">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Inferno Old Fashioned</h3>
+                            <span class="menu-item-price">$22</span>
+                        </div>
+                        <p class="menu-item-description">Premium bourbon, orange bitters, and a hint of smoked cinnamon, garnished with a flamed orange peel</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Signature</span>
+                            <span class="tag">Cocktail</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="beverages">
+                    <div class="menu-item-image">
+                        <img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=600&q=80" alt="Wine Selection">
+                        <div class="menu-item-overlay">
+                            <button class="view-details-btn"><i class="fas fa-eye"></i> View Details</button>
+                        </div>
+                    </div>
+                    <div class="menu-item-info">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-name">Premium Wine Selection</h3>
+                            <span class="menu-item-price">$35+</span>
+                        </div>
+                        <p class="menu-item-description">Curated selection of fine wines from renowned vineyards worldwide. Ask your server for recommendations</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Premium</span>
+                            <span class="tag">Wine</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Combos Section -->
+    <section class="combos" id="combos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Special Combos</span>
+                <h2 class="section-title">Perfect <span class="gradient-text">Pairings</span></h2>
+                <p class="section-subtitle">Save more with our specially curated combo meals</p>
+            </div>
+            <div class="combos-grid">
+                <div class="combo-card featured">
+                    <div class="combo-badge">Most Popular</div>
+                    <div class="combo-image">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Fire & Flavor Combo">
+                        <div class="combo-overlay"></div>
+                    </div>
+                    <div class="combo-info">
+                        <h3 class="combo-name">Fire & Flavor Combo</h3>
+                        <p class="combo-description">Perfect for couples - includes appetizer, two main courses, dessert, and wine pairing</p>
+                        <div class="combo-items">
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Truffle Arancini (Appetizer)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Wagyu Ribeye Steak (Main)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Lobster Thermidor (Main)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Chocolate Soufflé (Dessert)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Premium Wine Selection</span>
+                            </div>
+                        </div>
+                        <div class="combo-pricing">
+                            <span class="combo-original-price">$248</span>
+                            <span class="combo-price">$199</span>
+                            <span class="combo-save">Save $49</span>
+                        </div>
+                        <button class="btn btn-primary combo-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="combo-card">
+                    <div class="combo-image">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Inferno Feast">
+                        <div class="combo-overlay"></div>
+                    </div>
+                    <div class="combo-info">
+                        <h3 class="combo-name">Inferno Feast</h3>
+                        <p class="combo-description">Ultimate dining experience for groups - includes multiple courses and premium beverages</p>
+                        <div class="combo-items">
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Lobster Bisque (Appetizer)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Wagyu Beef Carpaccio (Appetizer)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Duck Confit (Main)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Black Truffle Pasta (Main)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Vanilla Crème Brûlée (Dessert)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Inferno Old Fashioned (Cocktail)</span>
+                            </div>
+                        </div>
+                        <div class="combo-pricing">
+                            <span class="combo-original-price">$189</span>
+                            <span class="combo-price">$159</span>
+                            <span class="combo-save">Save $30</span>
+                        </div>
+                        <button class="btn btn-primary combo-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+
+                <div class="combo-card">
+                    <div class="combo-image">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Date Night Special">
+                        <div class="combo-overlay"></div>
+                    </div>
+                    <div class="combo-info">
+                        <h3 class="combo-name">Date Night Special</h3>
+                        <p class="combo-description">Romantic dinner for two with premium selections and dessert</p>
+                        <div class="combo-items">
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Truffle Arancini (Appetizer)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Lobster Thermidor (Main)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Chocolate Soufflé (Dessert)</span>
+                            </div>
+                            <div class="combo-item">
+                                <i class="fas fa-check"></i>
+                                <span>Premium Wine (2 Glasses)</span>
+                            </div>
+                        </div>
+                        <div class="combo-pricing">
+                            <span class="combo-original-price">$128</span>
+                            <span class="combo-price">$99</span>
+                            <span class="combo-save">Save $29</span>
+                        </div>
+                        <button class="btn btn-primary combo-btn">
+                            <i class="fas fa-shopping-cart"></i>
+                            Order Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Gallery</span>
+                <h2 class="section-title">Experience the <span class="gradient-text">Ambiance</span></h2>
+                <p class="section-subtitle">Step into our world of fire, flavor, and elegance</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80" alt="Restaurant Interior">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Dining Area">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Food Presentation">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Bar Area">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="Kitchen">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Ambiance">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Contact Us</span>
+                <h2 class="section-title">Reserve Your <span class="gradient-text">Table</span></h2>
+                <p class="section-subtitle">Experience the fire. Book your table today.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h4>Location</h4>
+                        <p>123 Fire Street, Culinary District<br>New York, NY 10001</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <h4>Email</h4>
+                        <p>reservations@inferno.com</p>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <h4>Hours</h4>
+                        <p>Mon - Thu: 6:00 PM - 11:00 PM<br>Fri - Sun: 5:00 PM - 12:00 AM</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Phone Number" required>
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="form-group">
+                            <input type="date" required>
+                            <i class="fas fa-calendar"></i>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Number of Guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5+">5+ Guests</option>
+                            </select>
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Special Requests" rows="4"></textarea>
+                            <i class="fas fa-comment"></i>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Reserve Table
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-fire"></i>
+                        <span>INFERNO</span>
+                    </div>
+                    <p>Igniting culinary passion since 2009. Experience the fire, taste the excellence.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#combos">Combos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fire Street, NY</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@inferno.com</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get special offers and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 INFERNO Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Modal -->
+    <div class="modal" id="galleryModal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <img src="" alt="Gallery Image" id="modalImg">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
